@@ -13,11 +13,13 @@ html, body {
     padding: 0;
     display: flex;
     justify-content: center;
+
  
 }
 
 .MainContainer {
     height: 100vh;
+    height: 762px;
     width: 61.045vw;
     border: 5px solid red;
     display: grid;
@@ -241,9 +243,42 @@ html, body {
 
 .Project {
     background-color: white;
-    border-radius: 20px;
-
+    height: 130px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    border-left: 8px solid rgb(240, 180, 41);
+    font-family: "roboto", sans-serif, serif;
+    color: black;
+    padding: 20px;
+    justify-content: space-between;
 }
+
+.ProjectTexts > h5 {
+    margin-bottom: 4px;
+    margin-top: 0px;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.ProjectTexts > p {
+    margin-bottom: 0px;
+    margin-top: 0px;
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: gray;
+}
+
+#ProjectUI {
+    justify-self: flex-end;
+    align-self: flex-end;
+}
+
+#ProjectUI > img {
+    margin-right: 10px;
+}
+
+
 
 .YourProjects {
     grid-column: 1 / 2;
