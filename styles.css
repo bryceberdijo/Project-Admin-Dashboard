@@ -251,6 +251,7 @@ html, body {
     font-family: "roboto", sans-serif, serif;
     color: black;
     padding: 20px;
+    padding-right: 15px;
     justify-content: space-between;
 }
 
