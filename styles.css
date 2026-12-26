@@ -199,6 +199,11 @@ html, body {
 
 .Sidebar > ul > li > button > svg {
     margin-right: 15px;
+    font-family: "roboto", sans-serif, serif;
+    font-size: 0.9rem;
+    color: white;
+    font-weight: 700;
+    margin-left: 10px;
 }
 
 
@@ -206,7 +211,42 @@ html, body {
     grid-column: 2 / 3;
     grid-row: 2 / 3;
     background-color: var(--MainContent-Color);
+    padding-top: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 25px;
+    display: grid;
+    grid-template-columns: 2.8fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 20px;
 }
+
+.MainContent > div > h4 {
+    font-family: "roboto", sans-serif, serif;
+    font-size: 0.9rem;
+    color: black;
+    font-weight: 700;
+    margin-left: 0;
+    margin-top: 16px;
+}
+
+.YourProjects {
+    grid-column: 1 / 2;
+    grid-row: 1 / 3;
+    
+}
+
+.Announcements {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    
+}
+
+.Trending {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+}
+
 
 
 
