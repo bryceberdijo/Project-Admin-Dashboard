@@ -145,11 +145,60 @@ html, body {
     grid-column: 1 / 2;
     grid-row: 1 / 3;
     background-color: rgb(25, 146, 212);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 30px 2fr 3fr ;
+    padding: 10px;
+    gap: 20px;
+
 }
 
 
 
+.LogoSection {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
 
+.LogoSection > h3 {
+    font-family: "roboto", sans-serif, serif;
+    font-size: 1.2rem;
+    color: white;
+    margin: 0;
+    margin-left: 5px;
+}
+
+.Sidebar > ul {
+    padding: 0;
+}
+
+
+.Sidebar > ul > li {
+    list-style-type: none;
+    margin-bottom: 20px;
+}
+
+.Sidebar > ul > li > button {
+    background-color: rgb(25, 146, 212);
+    border: 0;
+    font-family: "roboto", sans-serif, serif;
+    font-size: 0.9rem;
+    color: white;
+    font-weight: 700;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0;
+}
+
+
+
+.Sidebar > ul > li > button > svg {
+    margin-right: 15px;
+}
 
 
 .MainContent {
