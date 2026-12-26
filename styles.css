@@ -292,6 +292,46 @@ html, body {
     grid-row: 1 / 2;
 }
 
+.AnnouncementsSection {
+    background-color: white;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    justify-content: space-between;
+}
+
+.AnnouncementsSection > div {
+    font-family: "roboto", sans-serif, serif;
+    color: black;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid gray;
+}
+
+.AnnouncementsSection > div > h5 {
+    margin-bottom: 4px;
+    margin-top: 0px;
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+
+.AnnouncementsSection > div > p {
+    margin-bottom: 0px;
+    margin-top: 0px;
+    font-size: 0.65rem;
+    font-weight: 400;
+    color: gray;
+}
+
+#AnnouncementsLast {
+    margin: 0;
+    border: 0;
+    padding: 0;
+}
+
+
+
 .Trending {
     grid-column: 2 / 3;
     grid-row: 2 / 3;
