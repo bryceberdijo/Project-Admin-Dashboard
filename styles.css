@@ -26,7 +26,40 @@ html, body {
     background-color: white;
     box-shadow: 0 4px 2px -2px gray;
     z-index: 1;
+    display: grid;
+    grid-template-columns: 1.628fr 1fr;
+    grid-template-rows: 1fr 1fr;
+
 }
+
+.Header > div > button {
+    background-color: white;
+    border: none;
+    margin: 0;
+    padding: 0;
+    height: 27px;
+    width: auto;
+}
+
+#SearchArea {
+    margin: 0;
+    padding: 0;
+    background-color: var(--MainContent-Color);
+    border-radius: 20px;
+    height: 27px;
+    width: 23vw;
+    border: none;
+    margin-left: 20px;
+}
+
+.Searchbar {
+    display: flex;
+    justify-self: start;
+    align-self: center;
+    margin-left: 30px;
+
+}
+
 
 .Sidebar {
     grid-column: 1 / 2;
