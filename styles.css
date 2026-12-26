@@ -253,7 +253,7 @@ html, body {
     padding: 20px;
     padding-right: 15px;
     justify-content: space-between;
-    box-shadow: 0 4px 2px -2px rgb(185, 185, 185);
+    box-shadow: 3px 4px 2px -2px rgb(185, 185, 185);
 }
 
 .ProjectTexts > h5 {
@@ -300,7 +300,7 @@ html, body {
     flex-direction: column;
     padding: 20px;
     justify-content: space-between;
-    box-shadow: 0 4px 2px -2px rgb(185, 185, 185);
+    box-shadow: 3px 4px 2px -2px rgb(185, 185, 185);
 }
 
 .AnnouncementsSection > div {
@@ -314,14 +314,14 @@ html, body {
 .AnnouncementsSection > div > h5 {
     margin-bottom: 4px;
     margin-top: 0px;
-    font-size: 0.72rem;
+    font-size: 0.65rem;
     font-weight: 600;
 }
 
 .AnnouncementsSection > div > p {
     margin-bottom: 0px;
     margin-top: 0px;
-    font-size: 0.65rem;
+    font-size: 0.58rem;
     font-weight: 400;
     color: gray;
 }
@@ -339,6 +339,65 @@ html, body {
     grid-row: 2 / 3;
 }
 
+#TrendingTag {
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-bottom: 19.2px;
+}
+
+.trendingSection {
+    background-color: white;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    justify-content: space-between;
+    box-shadow: 3px 4px 2px -2px rgb(185, 185, 185);
+}
 
 
+.usersection {
+    display: flex;
+    flex-direction: row;
+    justify-items: center;
+    align-items: center;
+    margin-bottom: 20px;
+
+}
+
+.usersection > img {
+    height: 3.7vh;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    border: 2px solid black;
+}
+
+.usersection > section {
+    display: flex;
+    flex-direction: column;
+    margin-left: 10px;
+
+}
+
+.usersection > section > p, h5 {
+    margin: 0;
+    font-family: "roboto", sans-serif, serif;
+}
+
+.usersection > section > p {
+    margin-bottom: 0px;
+    margin-top: 0px;
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: gray;
+}
+
+.usersection > section > h5 {
+    margin-bottom: 0px;
+    margin-top: 0px;
+    font-size: 0.83rem;
+    font-weight: 400;
+    color: rgb(0, 0, 0);
+}
 
