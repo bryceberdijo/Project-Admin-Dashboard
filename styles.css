@@ -31,7 +31,7 @@ html, body {
     grid-column: 2 / 3;
     grid-row: 1 / 2;
     background-color: white;
-    box-shadow: 0 4px 2px -2px gray;
+    box-shadow: 0 4px 2px -2px rgb(185, 185, 185);
     z-index: 1;
     display: grid;
     grid-template-columns: 1.628fr 1fr;
@@ -253,6 +253,7 @@ html, body {
     padding: 20px;
     padding-right: 15px;
     justify-content: space-between;
+    box-shadow: 0 4px 2px -2px rgb(185, 185, 185);
 }
 
 .ProjectTexts > h5 {
@@ -299,6 +300,7 @@ html, body {
     flex-direction: column;
     padding: 20px;
     justify-content: space-between;
+    box-shadow: 0 4px 2px -2px rgb(185, 185, 185);
 }
 
 .AnnouncementsSection > div {
