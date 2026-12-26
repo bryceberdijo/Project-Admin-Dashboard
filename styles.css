@@ -1,9 +1,14 @@
+:root {
+    --MainContent-Color: rgb(226, 232, 240);
+}
+
 
 html, body {
     margin: 0;
     padding: 0;
     display: flex;
     justify-content: center;
+ 
 }
 
 .MainContainer {
@@ -26,13 +31,13 @@ html, body {
 .Sidebar {
     grid-column: 1 / 2;
     grid-row: 1 / 3;
-    background-color: rgb(37, 150, 190);
+    background-color: rgb(25, 146, 212);
 }
 
 .MainContent {
     grid-column: 2 / 3;
     grid-row: 2 / 3;
-    background-color: rgb(226, 232, 240);
+    background-color: var(--MainContent-Color);
 }
 
 
